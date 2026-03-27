@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+  /* Basic styling for the container */
+  .menu-nav {
+    display: flex;
+    gap: 30px;
+    font-family: 'cursive', sans-serif; /* Mimics the script font in your image */
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  /* Default state for menu items */
+  .menu-item {
+    color: #888; /* Grey/muted color */
+    transition: color 0.3s ease;
+  }
+
+  /* The "active" class that will turn items orange */
+  .menu-item.active {
+    color: #ff9800; /* The orange color from your image */
+  }
+
+  /* Hover effect for better UX */
+  .menu-item:focus {
+    color: #ff9800;;
+  }
+</style>
+</head>
+<body>
+
+<div class="menu-nav">
+  <div class="menu-item" onclick="setActive(this)">All</div>
+  <div class="menu-item" onclick="setActive(this)">Starters</div>
+  <div class="menu-item active" onclick="setActive(this)">Salads</div>
+  <div class="menu-item" onclick="setActive(this)">Specialty</div>
+</div>
+
+<script>
+  function setActive(element) {
+    // 1. Remove 'active' class from all items
+    document.querySelectorAll('.menu-item').forEach(item => {
+      item.classList.remove('active');
+    });
+    
+    // 2. Add 'active' class to the clicked item
+    element.classList.add('active');
+  }
+</script>
+
+</body>
+</html>

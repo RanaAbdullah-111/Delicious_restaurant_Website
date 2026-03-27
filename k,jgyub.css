@@ -1,0 +1,77 @@
+@media (max-width: 1199px) {
+    body{
+        min-width: 1199px;
+    }
+    .nav-1{
+        height: 150px;
+    }
+    .nav-1 .nav-1-1{
+        height: 60px;
+        display: block;
+        justify-content: flex-end;
+        width: 100%;
+    }
+    .nav-1 .nav-1-1 .day{
+        display: none;
+    }
+    .nav-1 .nav-1-2{
+        height: 90px;
+        gap: 700px;
+    }
+    .book-a-table{
+        position: absolute;
+        right: 50px;
+        width: 150px;
+        top: 10px;
+        font-size: 20px;
+        height: 35px;
+        border-radius: 30px;
+    }
+    .nav{
+        position: absolute;
+        height: 0px;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.644);
+        top: 150px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 20px;
+    }
+    .nav-10{
+        height: 230px;
+    }
+    .nav-1-2-button{
+        display: block;
+    }
+    /* .scroller,
+    #carouselExampleDark,
+    .carousel-inner,
+    .carousel-item{
+        width: 100% !important;
+        width: 100% !important;
+
+    } */
+    #about{
+        width: 91%;
+    }
+    #about .about-1 .about-1-2{
+        overflow: hidden;
+        height: 111%;
+    }
+    .why-us{
+        width: 91%;
+        background-color: green;
+        height: 1000px;
+    }
+    .why-us .why-us-1{
+        background-color: yellow;
+    }
+    .why-us .why-2-div{
+        flex-direction: column;
+        height: 800px;
+
+    }
+}
